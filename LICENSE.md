@@ -1,4 +1,4 @@
-# 
+# Elite AI Plant Species Classifier presets. Featuring AI-ethics and explainable-AI — optimized for maximum performance.
 
 
 
